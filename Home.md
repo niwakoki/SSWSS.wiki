@@ -24,7 +24,8 @@ To simulate the channel in each cell
 To check whether this current call is finished or not  
 ## Model  Flow  Chart
 <img src="https://github.com/niwakoki/SSWSS/blob/master/Model.png?raw=true" alt="alt text">
-# Results  & Analysis & Verification
+# Results & Analysis & Verification  
+
 Results can be shown as follows:
   
 
