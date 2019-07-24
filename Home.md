@@ -46,7 +46,7 @@ The conclusions can be listed as follows:
 
 + Fan Yifan, Harbin Institute of Technology,  
 
-+ Yang Yi, Shanghai Jiaotong University,  
++ Yang Yi, Southwest Jiaotong University,  
 # Advisor
   
 + Prof. Gary TAN  
