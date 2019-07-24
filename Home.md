@@ -30,9 +30,11 @@ Results can be shown as follows:
 
 <img src="https://github.com/niwakoki/SSWSS/blob/master/Results.png?raw=true" alt="alt text">  
 # Conclusions  
+
 The conclusions can be listed as follows:  
 <img src="https://github.com/niwakoki/SSWSS/blob/master/Conclusion2.png?raw=true">  
-# Author
+# Author  
+
 + Xu Yanzhi, Xi'an Jiaotong University, minefantast@gmail.com  
 
 + Li Jiabao, Xi'an Jiaotong University, ljb250250@126.com  
