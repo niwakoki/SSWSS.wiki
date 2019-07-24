@@ -22,17 +22,22 @@ To simulate the channel base in each cell
 To simulate the channel in each cell   
 5. Flag  
 To check whether this current call is finished or not  
+
 ## Model  Flow  Chart
-<img src="https://github.com/niwakoki/SSWSS/blob/master/Model.png?raw=true" alt="alt text">
-# Results & Analysis & Verification
+<img src="https://github.com/niwakoki/SSWSS/blob/master/Model.png?raw=true" alt="alt text">  
+
+# Results & Analysis & Verification  
 
 Results can be shown as follows:
   
 
 <img src="https://github.com/niwakoki/SSWSS/blob/master/Results.png?raw=true" alt="alt text">  
-# Conclusions
+
+# Conclusions  
+
 The conclusions can be listed as follows:  
 <img src="https://github.com/niwakoki/SSWSS/blob/master/Conclusion2.png?raw=true">  
+
 # Author  
 
 + Xu Yanzhi, Xi'an Jiaotong University, minefantast@gmail.com  
